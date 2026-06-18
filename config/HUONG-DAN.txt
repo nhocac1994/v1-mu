@@ -1,0 +1,66 @@
+═══════════════════════════════════════════════════════
+  HƯỚNG DẪN CONFIG — MU HN XUA Landing Page
+═══════════════════════════════════════════════════════
+
+📁 CẤU TRÚC FILE CONFIG
+───────────────────────────────────────────────────────
+config/site.json         → Hero, menu, tải game, hỗ trợ, nền, meta
+config/events.json       → Lịch mở, đua top, sự kiện FB, khuyến mãi
+config/server-info.json  → Thông tin máy chủ, roadmap, phím tắt
+content/facebook-copy.txt → Nội dung copy sự kiện Facebook (text thuần)
+
+Sau khi sửa file config → chạy lại: npm run dev
+
+
+🖼 ẢNH NỀN (BACKGROUND) — KÍCH THƯỚC KHUYÊN DÙNG
+───────────────────────────────────────────────────────
+Ảnh dọc (portrait) — khuyên dùng cho trang này:
+  Khuyên dùng : 2304 × 4096 px  (tỉ lệ 9:16)
+  Tối thiểu   : 1080 × 1920 px
+  Lý tưởng    : 2160 × 3840 px hoặc lớn hơn
+
+Ảnh ngang (landscape) — nếu dùng lại ảnh ngang:
+  Khuyên dùng : 2560 × 1440 px  (16:9)
+  Tối thiểu   : 1920 × 1080 px
+
+Định dạng   : PNG, WebP hoặc JPG
+Dung lượng  : ≤ 3 MB (ảnh dọc thường nặng hơn)
+
+Bố cục ảnh dọc:
+  • Đặt nhân vật/chủ thể ở PHẦN TRÊN ảnh (hero zone)
+  • Phần dưới ảnh sẽ hiện khi cuộn trang (parallax)
+  • Neo ảnh: center top — không bị cắt mất đầu
+
+Bố cục ảnh ngang:
+  • Đặt nhân vật ở giữa-trên
+  • position: "center 42%"
+
+Đặt file ảnh vào : public/images/
+Cập nhật trong config/site.json → background:
+
+  "background": {
+    "image": "/images/ten-anh.png",
+    "width": 2304,
+    "height": 4096,
+    "scale": 1,
+    "position": "center top"
+  }
+
+  width/height : kích thước thật của file PNG (px) — hệ thống tự nhận dọc/ngang
+  scale        : 1.0 cho ảnh dọc, 0.85–0.95 cho ảnh ngang nếu cần thu nhỏ
+  position     : "center top" (ảnh dọc) hoặc "center 42%" (ảnh ngang)
+
+
+📐 PANEL NỘI DUNG
+───────────────────────────────────────────────────────
+Chiều rộng panel tối đa : 1280px (config/site.json → layout.panelMaxWidth)
+Ảnh nền nên rộng hơn panel để parallax không lộ viền trắng/đen
+
+
+✏️ CHỈNH NỘI DUNG NHANH
+───────────────────────────────────────────────────────
+• Đổi tên server     → site.json (hero.title) + server-info.json (serverName)
+• Đổi link tải game  → site.json → download.clients[].url
+• Đổi link Fanpage   → site.json → support.links[].url
+• Thêm sự kiện đua top → events.json → topOpen.events[]
+• Sửa exp/drop       → server-info.json → stats[]

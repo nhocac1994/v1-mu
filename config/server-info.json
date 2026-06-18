@@ -1,0 +1,61 @@
+{
+  "serverName": "MU HN XUA",
+  "sectionTitle": "Thông Tin Máy Chủ",
+  "stats": [
+    { "icon": "sword", "text": "Exp: 200x; Tỉ lệ Drop: 5%", "color": "green" },
+    { "icon": "sword", "text": "Antihack 100%", "color": "green" },
+    { "icon": "sword", "text": "Phiên bản: Phiên Bản Season 2 Cổ Điển", "color": "green" },
+    { "icon": "sword", "text": "Giới hạn Reset 10 lần / ngày. CN Được 20 Lần", "color": "yellow" },
+    { "icon": "sword", "text": "Reset thường: 330lv. Reset VIP: 300lv", "color": "yellow" },
+    { "icon": "sword", "text": "Giới hạn Tài Khoản: 2 Tài Khoản / 1 PC", "color": "yellow" },
+    { "icon": "sword", "text": "Tự động Party: /setpass, PT tối đa 10 người", "color": "yellow" },
+    { "icon": "sword", "text": "Chức Năng Treo Offline Vip vàng để sử dụng", "color": "yellow" }
+  ],
+  "features": [
+    { "icon": "sun", "text": "Giữ giá trị đồ. Kích cảm mu bản gốc", "color": "yellow" },
+    { "icon": "sun", "text": "Giữ nguyên cảm giác Season 2 Classic đúng chất, chỉ bổ sung tiện ích hiện đại không phá cân bằng.", "color": "green" },
+    { "icon": "sun", "text": "Cân bằng Class, Class phụ thuộc trang bị không phải chỉ số Reset.", "color": "yellow" },
+    { "icon": "sun", "text": "Cân bằng sức mạnh trang bị: Hộp Đồ: +14 | Kundun, Erohim: +15 | Boss Năm: Ngọc Full -10 + 30% HP", "color": "green" }
+  ],
+  "policy": [
+    { "icon": "sun", "text": "Minh bạch 100% - Không can thiệp vào kết quả game", "color": "green" },
+    { "icon": "sun", "text": "Hệ thống Chế đồ - Dung Luyện: Nguyên liệu rơi từ quái, Boss. Thất bại mất nguyên liệu.", "color": "green" },
+    { "icon": "sun", "text": "Hệ thống Săn Boss: Boss rơi nguyên liệu quý, không bán trực tiếp.", "color": "green" },
+    { "icon": "sun", "text": "Không tuồn đồ, không bán đồ lậu, không can thiệp kết quả.", "color": "green" }
+  ],
+  "info": [
+    { "icon": "check", "text": "Tạo nhân vật miễn phí", "color": "white" },
+    { "icon": "check", "text": "Nhân vật mới tặng: 0 Reset / 400 lv / 10k Point / 10m Zen", "color": "green" },
+    { "icon": "check", "text": "Lưu ý: Vip vàng nhận thêm quà tân thủ và buff treo offline.", "color": "green" }
+  ],
+  "events": [
+    { "icon": "gift", "text": "Sự kiện hàng tuần, hàng tháng liên tục", "color": "white" },
+    { "icon": "gift", "text": "Đua Top Alpha Test, Open, BC, DV, CC", "color": "white" }
+  ],
+  "roadmap": [
+    { "stt": 1, "time": "17/06/2026", "info": "Alpha Test — 13h00" },
+    { "stt": 2, "time": "18/06/2026", "info": "Open Beta Chính Thức — 13h00" },
+    { "stt": 3, "time": "Day 1", "info": "Mở Wing 1, vũ khí +9" },
+    { "stt": 4, "time": "Day 3", "info": "Mở Wing 2, level cap 350" },
+    { "stt": 5, "time": "Day 5", "info": "Mở sự kiện Blood Castle" },
+    { "stt": 6, "time": "Day 7", "info": "Mở Devil Square, level cap 370" },
+    { "stt": 7, "time": "Day 10", "info": "Mở Quay +11" },
+    { "stt": 8, "time": "Day 14", "info": "Mở Wing 3, level cap 400" },
+    { "stt": 9, "time": "Day 20", "info": "Mở Quay +15" },
+    { "stt": 10, "time": "Day 25", "info": "Mở Boss hunt event" },
+    { "stt": 11, "time": "Day 30", "info": "Mở Castle Siege" }
+  ],
+  "ingameFeatures": [
+    { "stt": 1, "feature": "H", "note": "Xem lịch sự kiện" },
+    { "stt": 2, "feature": "J", "note": "Ngân hàng Jewel" },
+    { "stt": 3, "feature": "F10", "note": "Bật/tắt Camera 3D" },
+    { "stt": 4, "feature": "/change", "note": "Lệnh làm nhiệm vụ" },
+    { "stt": 5, "feature": "/reset auto", "note": "Tự động reset" },
+    { "stt": 6, "feature": "/resetvip auto", "note": "Tự động reset VIP" },
+    { "stt": 7, "feature": "/setpass", "note": "Đặt mật khậu Party" },
+    { "stt": 8, "feature": "/post", "note": "Chat thế giới" },
+    { "stt": 9, "feature": "/buy", "note": "Mua vật phẩm NPC" },
+    { "stt": 10, "feature": "/offlevel", "note": "Treo offline (VIP)" },
+    { "stt": 11, "feature": "/move", "note": "Di chuyển nhanh" }
+  ]
+}

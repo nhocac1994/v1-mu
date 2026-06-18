@@ -1,0 +1,75 @@
+{
+  "meta": {
+    "title": "MU HN XUA — Season 2.0 Classic",
+    "description": "MU Online private server — Phiên bản Season 2.0 Classic"
+  },
+  "hero": {
+    "subtitle": "Huyền Thoại Mu HN Xua",
+    "title": "MU HN XUA",
+    "tagline": "Phiên Bản Season 2.0 — Classic",
+    "schedule": [
+      { "icon": "⚡", "text": "Alpha Test: 13h00 ngày 17/06/2026" },
+      { "icon": "🔥", "text": "Open Beta Chính Thức: 13h00 ngày 18/06/2026" }
+    ],
+    "stats": ["⚔ EXP x50", "Drop x30", "Online 24/7"]
+  },
+  "nav": [
+    { "label": "Đua Top", "href": "#top-open" },
+    { "label": "Tải xuống", "href": "#download" },
+    { "label": "Thông tin máy chủ", "href": "#server-info" },
+    { "label": "Sự kiện", "href": "#events" },
+    { "label": "Hỗ trợ", "href": "#support" }
+  ],
+  "download": {
+    "title": "Tải Game",
+    "description": "Tải client MU HN XUA Season 2.0 và bắt đầu hành trình của bạn.",
+    "clients": [
+      {
+        "title": "Full Client",
+        "description": "Bản đầy đủ, khuyên dùng",
+        "size": "~1.2 GB",
+        "url": "#"
+      },
+      {
+        "title": "Mini Client",
+        "description": "Tải nhanh, patch sau",
+        "size": "~350 MB",
+        "url": "#"
+      }
+    ]
+  },
+  "support": {
+    "title": "Hỗ Trợ",
+    "description": "Cần giúp đỡ? Liên hệ đội ngũ hỗ trợ MU HN XUA.",
+    "links": [
+      { "label": "Fanpage", "url": "#" },
+      { "label": "Zalo Group", "url": "#" }
+    ]
+  },
+  "footer": {
+    "text": "© 2026 MU HN XUA — Season 2.0 Classic. All rights reserved."
+  },
+  "background": {
+    "image": "/images/hero-anime.png",
+    "width": 2304,
+    "height": 4096,
+    "scale": 1,
+    "position": "center top",
+    "offsetY": -50,
+    "parallaxScroll": 0.22,
+    "parallaxMouse": 12,
+    "recommended": {
+      "width": 2304,
+      "height": 4096,
+      "minWidth": 1080,
+      "minHeight": 1920,
+      "aspectRatio": "9:16",
+      "formats": ["webp", "jpg", "png"],
+      "maxFileSizeMB": 3,
+      "note": "Ảnh dọc 9:16. Neo trên cùng (center top). Đặt nhân vật/chủ thể ở phần trên ảnh."
+    }
+  },
+  "layout": {
+    "panelMaxWidth": 1280
+  }
+}

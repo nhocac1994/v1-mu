@@ -1,0 +1,63 @@
+{
+  "serverCluster": "MU HN XUA",
+  "scheduleTitle": "📅 Lịch Mở Server",
+  "schedule": [
+    { "label": "Alpha Test", "time": "13h00 ngày 17/06/2026", "icon": "⚡" },
+    { "label": "Open Beta Chính Thức", "time": "13h00 ngày 18/06/2026", "icon": "🔥" }
+  ],
+  "topOpen": {
+    "title": "🏆 ĐUA TOP OPEN CỤM MÁY CHỦ {server} 🏆",
+    "footnote": "* Thể lệ chi tiết và bảng xếp hạng được cập nhật tại group Zalo chính thức.",
+    "events": [
+      {
+        "title": "ĐUA TOP BC",
+        "period": "13h00 18/06 -> 23h59 24/06",
+        "prizes": [
+          { "rank": "TOP 1", "reward": "3.000.000 WC | HOẶC QUY ĐỔI CẶP RING 1OP+PEN 2OP" },
+          { "rank": "TOP 2", "reward": "2.000.000 WC | HOẶC QUY ĐỔI CẶP RING 1OP+PEN 1OP" },
+          { "rank": "TOP 3", "reward": "1.000.000 WC | HOẶC QUY ĐỔI CẶP RING 1OP" }
+        ]
+      },
+      {
+        "title": "ĐUA TOP BOSS",
+        "period": "13h00 18/06 -> 23h59 24/06",
+        "prizes": [
+          { "rank": "TOP 1", "reward": "3.000.000 WC | HOẶC QUY ĐỔI CẶP RING 1OP+PEN 2OP" },
+          { "rank": "TOP 2", "reward": "2.000.000 WC | HOẶC QUY ĐỔI CẶP RING 1OP+PEN 1OP" },
+          { "rank": "TOP 3", "reward": "1.000.000 WC | HOẶC QUY ĐỔI CẶP RING 1OP" }
+        ]
+      },
+      {
+        "title": "DONATE NHIỀU NHẤT",
+        "period": "13h00 18/06 -> 23h59 24/06",
+        "prizes": [
+          { "rank": "TOP 1", "reward": "5.000.000 WC | HOẶC QUY ĐỔI CẶP RING 2OP+PEN 2OP" },
+          { "rank": "TOP 2", "reward": "3.000.000 WC | HOẶC QUY ĐỔI CẶP RING 1OP+PEN 2OP" },
+          { "rank": "TOP 3", "reward": "2.000.000 WC | HOẶC QUY ĐỔI CẶP RING 1OP+PEN 1OP" }
+        ]
+      }
+    ]
+  },
+  "facebookEvent": {
+    "title": "📘 SỰ KIỆN ĐĂNG NHÓM FACEBOOK 📘",
+    "subtitle": "🎁 NHẬN NGAY 100.000 WCOIN 🎁",
+    "rules": [
+      { "label": "Yêu cầu", "text": "Đăng bài giới thiệu MU HN XUA vào 5 group Facebook MU Việt Nam." },
+      { "label": "Phần thưởng", "text": "100.000 WCOIN", "highlight": true },
+      { "label": "Cách nhận", "text": "Chụp ảnh bài đăng, gửi Admin tại group Zalo hỗ trợ." }
+    ],
+    "copyFile": "content/facebook-copy.txt",
+    "copyButtonLabel": "📋 COPY NỘI DUNG",
+    "footnote": "※ Mỗi tài khoản chỉ nhận thưởng 1 lần. Bài viết phải giữ công khai ít nhất 24h."
+  },
+  "promoEvent": {
+    "title": "⚡ SIÊU KHUYẾN MẠI X2 WCOIN VÀ RESET MỐC ⚡",
+    "period": "📅 THỜI GIAN: 18/06/2026 → 24/06/2026",
+    "subtitle": "🎁 THƯỞNG X2 WCOIN KHI ỦNG HỘ ĐỦ MỐC 🎁",
+    "milestones": [
+      { "donate": "100k", "total": "200k WCOIN" },
+      { "donate": "300k", "total": "600k WCOIN" },
+      { "donate": "500k", "total": "1.000k WCOIN" }
+    ]
+  }
+}
