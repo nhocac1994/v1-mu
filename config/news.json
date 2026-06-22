@@ -1,0 +1,78 @@
+{
+  "slides": [
+    {
+      "image": "/images/slide-2.png",
+      "title": "PCPOINT BOSS",
+      "subtitle": "Săn Boss — Nhận thưởng lớn mỗi ngày"
+    },
+    {
+      "image": "/images/slide-3.png",
+      "title": "ĐUA TOP OPEN",
+      "subtitle": "Alpha Test 17/06 — Open Beta 18/06/2026"
+    },
+    {
+      "image": "/images/hero-anime.png",
+      "title": "MU HN XUA",
+      "subtitle": "Phiên Bản Season 2.0 — Classic"
+    }
+  ],
+  "tabs": ["TẤT CẢ", "TIN TỨC", "SỰ KIỆN", "CẬP NHẬT", "BẢO TRÌ", "HƯỚNG DẪN"],
+  "articles": [
+    {
+      "id": "1",
+      "tag": "HOT",
+      "tagStyle": "hot",
+      "category": "TIN TỨC",
+      "title": "CHÍNH SÁCH HOÀN TIỀN NẠP WCOIN",
+      "date": "16/06/2026",
+      "url": "#"
+    },
+    {
+      "id": "2",
+      "tag": "HOT",
+      "tagStyle": "hot",
+      "category": "TIN TỨC",
+      "title": "CHÍNH SÁCH HOÀN TIỀN NẠP WCOIN",
+      "date": "16/06/2026",
+      "url": "#"
+    },
+    {
+      "id": "3",
+      "tag": "SỰ KIỆN",
+      "tagStyle": "event",
+      "category": "SỰ KIỆN",
+      "title": "ĐUA TOP BC — BOSS — DONATE OPEN SERVER",
+      "date": "15/06/2026",
+      "url": "#"
+    },
+    {
+      "id": "4",
+      "tag": "SỰ KIỆN",
+      "tagStyle": "event",
+      "category": "SỰ KIỆN",
+      "title": "KHUYẾN MÃI X2 WCOIN — MỐC DONATE",
+      "date": "14/06/2026",
+      "url": "#"
+    },
+    {
+      "id": "5",
+      "tag": "CẬP NHẬT",
+      "tagStyle": "update",
+      "category": "CẬP NHẬT",
+      "title": "Cập nhật Anti Hack 100% — Season 2 Classic",
+      "date": "13/06/2026",
+      "url": "#"
+    },
+    {
+      "id": "6",
+      "tag": "HƯỚNG DẪN",
+      "tagStyle": "guide",
+      "category": "HƯỚNG DẪN",
+      "title": "Hướng dẫn tân thủ — Tạo nhân vật & Reset",
+      "date": "12/06/2026",
+      "url": "#"
+    }
+  ],
+  "viewAllLabel": "XEM TẤT CẢ",
+  "viewAllUrl": "#"
+}

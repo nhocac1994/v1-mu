@@ -1,6 +1,15 @@
 {
   "serverName": "MU HN XUA",
   "sectionTitle": "Thông Tin Máy Chủ",
+  "sidebarTitle": "THÔNG TIN MÁY CHỦ",
+  "sidebarStats": [
+    { "label": "Phiên bản", "value": "Season 2.0 - Classic" },
+    { "label": "EXP Rate", "value": "200x" },
+    { "label": "Drop Rate", "value": "10" },
+    { "label": "Max Level", "value": "400" },
+    { "label": "Reset", "value": "5 Lần một ngày", "highlight": "red" },
+    { "label": "Anti Hack", "value": "99% không thể hack" }
+  ],
   "stats": [
     { "icon": "sword", "text": "Exp: 200x; Tỉ lệ Drop: 5%", "color": "green" },
     { "icon": "sword", "text": "Antihack 100%", "color": "green" },

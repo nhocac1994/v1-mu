@@ -1,5 +1,6 @@
 export {
   siteConfig,
+  newsConfig,
   eventsConfig,
   serverInfoConfig,
   interpolate,

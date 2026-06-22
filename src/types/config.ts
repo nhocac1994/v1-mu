@@ -1,48 +1,50 @@
 export type ListIcon = "sword" | "sun" | "check" | "gift";
-export type TextColor = "yellow" | "green" | "white";
+export type TextColor = "yellow" | "green" | "white" | "red";
 
 export type SiteConfig = {
   meta: { title: string; description: string };
-  hero: {
-    subtitle: string;
-    title: string;
-    tagline: string;
-    schedule: { icon: string; text: string }[];
-    stats: string[];
+  brand: { name: string; shortName: string };
+  header: {
+    onlineCount: number;
+    nav: { label: string; href: string }[];
   };
-  nav: { label: string; href: string }[];
+  hero: { title: string; tagline: string };
+  account: {
+    title: string;
+    loginAction: string;
+    registerUrl: string;
+    forgotPasswordUrl: string;
+    loginLabel: string;
+    registerLabel: string;
+    forgotLabel: string;
+  };
+  quickLinks: { title: string; href: string; icon: string }[];
   download: {
     title: string;
-    description: string;
-    clients: { title: string; description: string; size: string; url: string }[];
+    clients: { title: string; size: string; url: string }[];
   };
   support: {
-    title: string;
-    description: string;
-    links: { label: string; url: string }[];
+    floating: { label: string; url: string; icon: string }[];
   };
   footer: { text: string };
-  background: {
-    image: string;
-    width: number;
-    height: number;
-    scale: number;
-    position: string;
-    offsetY: number;
-    parallaxScroll: number;
-    parallaxMouse: number;
-    recommended: {
-      width: number;
-      height: number;
-      minWidth: number;
-      minHeight: number;
-      aspectRatio: string;
-      formats: string[];
-      maxFileSizeMB: number;
-      note: string;
-    };
-  };
-  layout: { panelMaxWidth: number };
+  background: { image: string; overlay: boolean };
+  layout: { maxWidth: number };
+};
+
+export type NewsConfig = {
+  slides: { image: string; title: string; subtitle: string }[];
+  tabs: string[];
+  articles: {
+    id: string;
+    tag: string;
+    tagStyle: "hot" | "event" | "update" | "guide" | "maintenance";
+    category: string;
+    title: string;
+    date: string;
+    url: string;
+  }[];
+  viewAllLabel: string;
+  viewAllUrl: string;
 };
 
 export type EventsConfig = {
@@ -77,6 +79,8 @@ export type EventsConfig = {
 export type ServerInfoConfig = {
   serverName: string;
   sectionTitle: string;
+  sidebarTitle: string;
+  sidebarStats: { label: string; value: string; highlight?: TextColor }[];
   stats: { icon: ListIcon; text: string; color?: TextColor }[];
   features: { icon: ListIcon; text: string; color?: TextColor }[];
   policy: { icon: ListIcon; text: string; color?: TextColor }[];
